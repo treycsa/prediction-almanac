@@ -64,6 +64,7 @@ prediction-almanac/
 ├─ templates/README.md.j2          jinja2
 ├─ scripts/
 │  ├─ build.py                     data/* -> README.md
+│  ├─ site.py                      data/* -> site_src/ (MkDocs pages, step 6)
 │  ├─ refresh.py                   volume, repo health, blog last_post
 │  ├─ enrich.py                    http helpers, shared with intake later
 │  ├─ vet.py                       PLANNED: model vetting -> JSON verdict
@@ -76,6 +77,7 @@ prediction-almanac/
       ├─ validate.yml              on PR: build.py --validate, no secrets
       ├─ build.yml                 on push to main: rebuild and commit README
       ├─ refresh.yml               daily cron: fetch, rebuild, commit
+      ├─ pages.yml                 build the MkDocs site and publish it to Pages
       └─ intake.yml                on issues labelled "submission" + a 2-day sweep
 ```
 
@@ -307,5 +309,8 @@ vetting lands it's cents per submission.
 5. ✅ `intake.py`: gates, one model call, decision in code; auto-merge for tools above the confidence bar. The
    flagship, and the launch post: *"Every awesome list dies the day the maintainer stops
    merging PRs. So I built one that reviews and merges them itself."*
-6. ⬜ MkDocs Pages site off the same data, with per-platform pages carrying the `data:`
-   block that no longer renders in the README.
+6. ✅ MkDocs Pages site off the same data, with per-platform pages carrying the `data:`
+   block that no longer renders in the README. `scripts/site.py` writes `site_src/`
+   (gitignored) reusing build.py's helpers, `site.py --check` fails on dead internal links,
+   and `.github/workflows/pages.yml` publishes after every data push, refresh or rebuild.
+   One-time owner step: Settings > Pages > Source = GitHub Actions.

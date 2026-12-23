@@ -1,0 +1,51 @@
+# Publishes the MkDocs site (SPEC step 6) to GitHub Pages from the same data as the README.
+# The daily refresh and the README rebuild commit with GITHUB_TOKEN, which does not fire
+# push events, so this also runs when either of those workflows finishes.
+name: pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "config.yml"
+      - "scripts/site.py"
+      - "scripts/build.py"
+      - "mkdocs.yml"
+  workflow_run:
+    workflows: [refresh, build]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python scripts/site.py --check
+      - run: mkdocs build --strict
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
