@@ -10,3 +10,7 @@ venv/
 .env
 .env.*
 !.env.example
+
+# generated site (scripts/site.py + mkdocs build)
+site_src/
+site/

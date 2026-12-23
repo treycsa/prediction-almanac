@@ -1,0 +1,22 @@
+# The site is generated: scripts/site.py writes site_src/ from data/, mkdocs builds it.
+# Never edit site_src/ by hand; edit data/*.yaml.
+site_name: Prediction Almanac
+site_description: Every prediction market worth trading, the data you can backtest on, and the tools people have shipped.
+docs_dir: site_src
+site_dir: site
+theme:
+  name: material
+  features:
+    - navigation.indexes
+    - navigation.sections
+    - search.suggest
+  palette:
+    - scheme: default
+      toggle: { icon: material/brightness-7, name: Dark mode }
+    - scheme: slate
+      toggle: { icon: material/brightness-4, name: Light mode }
+markdown_extensions:
+  - tables
+  - attr_list
+plugins:
+  - search
