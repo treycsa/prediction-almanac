@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-25",
+  "generated_on": "2026-12-26",
   "site": {
     "title": "Prediction Almanac",
     "repo": "kachence/prediction-almanac",
@@ -34,7 +34,7 @@
           "url": "https://predict.fun",
           "type": "CLOB, Blast",
           "launched": 2024,
-          "volume": "$584.8M/30d",
+          "volume": "$589.8M/30d",
           "geo": {
             "text": "🌍 exc. 🇺🇸🇬🇧🇦🇺🇫🇷 +9",
             "title": "Cannot trade: United States, United Kingdom, Australia, France, Singapore, Belgium, Cuba, Iran, North Korea, Poland, Syria, Thailand, Taiwan",
@@ -60,7 +60,7 @@
           "url": "https://app.opinion.trade",
           "type": "CLOB, BNB Chain",
           "launched": 2025,
-          "volume": "$802.1k/30d",
+          "volume": "$826k/30d",
           "geo": {
             "text": "🌍 exc. 🇺🇸🇬🇧🇫🇷🇨🇳 +10",
             "title": "Cannot trade: United States, United Kingdom, France, China, Singapore, Cuba, Hong Kong, Iran, North Korea, South Korea, Poland, Syria, Thailand, Taiwan",
@@ -73,7 +73,7 @@
           "url": "https://limitless.exchange",
           "type": "CLOB, Base",
           "launched": 2024,
-          "volume": "$257.7k/30d",
+          "volume": "$246k/30d",
           "geo": {
             "text": "🌍 exc. 🇺🇸🇧🇾🇨🇺🇮🇷🇰🇵🇷🇺🇸🇾",
             "title": "Cannot trade: United States, Belarus, Cuba, Iran, North Korea, Russia, Syria",
@@ -86,7 +86,7 @@
           "url": "https://myriad.markets",
           "type": "CLOB, BNB Chain +3",
           "launched": 2025,
-          "volume": "$13.2k/30d",
+          "volume": "$12.9k/30d",
           "geo": {
             "text": "🌍 exc. 🇺🇸🇫🇷🇸🇬🇧🇸 +14",
             "title": "Cannot trade: United States, France, Singapore, Bahamas, Botswana, Switzerland, Iran, Cambodia, North Korea, Cayman Islands, Libya, Malta, Sudan, Somalia, Syria, +3 more",
@@ -106,7 +106,7 @@
           "url": "https://kalshi.com",
           "type": "Regulated exchange",
           "launched": 2021,
-          "volume": "$19.7B/30d",
+          "volume": "$19.6B/30d",
           "geo": {
             "text": "🌍 exc. 🇬🇧🇨🇦🇦🇺🇫🇷 +51",
             "title": "Cannot trade: United Kingdom, Canada, Australia, France, Italy, China, India, Singapore, United Arab Emirates, Afghanistan, Angola, Belgium, Burkina Faso, Bulgaria, Bolivia, +40 more",
@@ -119,7 +119,7 @@
           "url": "https://www.gemini.com/predictions",
           "type": "Regulated exchange",
           "launched": 2025,
-          "volume": "$53.7M/30d",
+          "volume": "$54.4M/30d",
           "geo": {
             "text": "only 🇺🇸",
             "title": "Can trade: United States",
@@ -489,9 +489,9 @@
           "url": "https://github.com/ccxt/ccxt",
           "description": "The long-established unified trading library, which now lists Polymarket, Kalshi, Limitless and Myriad alongside 100+ crypto exchanges across seven languages.",
           "covers": "polymarket, kalshi, limitless, myriad",
-          "extra": "45,366★ · 2026-12-24",
-          "stars": 45366,
-          "last_commit": "2026-12-24",
+          "extra": "45,374★ · 2026-12-25",
+          "stars": 45374,
+          "last_commit": "2026-12-25",
           "health": "active",
           "access": null
         },
@@ -500,8 +500,8 @@
           "url": "https://github.com/alsk1992/CloddsBot",
           "description": "Self-hosted autonomous agent spanning prediction markets, perps and DEXs, with Kelly sizing, VaR and CVaR limits and circuit breakers.",
           "covers": "polymarket, kalshi, manifold, metaculus, predict-fun",
-          "extra": "3,199★ · 2026-12-11",
-          "stars": 3199,
+          "extra": "3,201★ · 2026-12-11",
+          "stars": 3201,
           "last_commit": "2026-12-11",
           "health": "active",
           "access": null
@@ -511,8 +511,8 @@
           "url": "https://github.com/pmxt-dev/pmxt",
           "description": "CCXT-style unified API across 14+ prediction markets, with Python and TypeScript SDKs, a CLI, and MCP integration - one integration instead of fourteen.",
           "covers": "polymarket, kalshi, limitless, myriad, metaculus, gemini-predictions",
-          "extra": "2,248★ · 2026-09-30",
-          "stars": 2248,
+          "extra": "2,251★ · 2026-09-30",
+          "stars": 2251,
           "last_commit": "2026-09-30",
           "health": "active",
           "access": null
@@ -544,8 +544,8 @@
           "url": "https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent",
           "description": "Prices baskets of related event contracts against five no-arbitrage relations at executable prices net of each venue's fees, then trades them live or on paper under pre-trade risk limits.",
           "covers": "kalshi, polymarket",
-          "extra": "647★ · 2026-12-22",
-          "stars": 647,
+          "extra": "649★ · 2026-12-22",
+          "stars": 649,
           "last_commit": "2026-12-22",
           "health": "active",
           "access": null
@@ -588,8 +588,8 @@
           "url": "https://github.com/braedonsaunders/homerun",
           "description": "Write Python strategies, backtest them on L2 book replay with Cox hazard fill modelling, then run the same code in shadow or live mode.",
           "covers": "polymarket, kalshi",
-          "extra": "240★ · 2026-10-27",
-          "stars": 240,
+          "extra": "241★ · 2026-10-27",
+          "stars": 241,
           "last_commit": "2026-10-27",
           "health": "active",
           "access": null
@@ -992,7 +992,7 @@
           "url": "https://www.alphanume-research.com/",
           "description": "Free quant-flavoured writing on actually trading these venues - order-book mechanics, bonding bots, and how platform rule changes hit short-dated markets.",
           "covers": null,
-          "extra": "2026-12-06",
+          "extra": "2026-12-25",
           "stars": null,
           "last_commit": null,
           "health": null,
@@ -1036,7 +1036,7 @@
           "url": "https://nexteventhorizon.substack.com",
           "description": "Dustin Gouker's near-daily free trade publication on volume shifts, contract design, exchange litigation and CFTC/state regulation - the structural risk that moves liquidity.",
           "covers": null,
-          "extra": "2026-12-11",
+          "extra": "2026-12-23",
           "stars": null,
           "last_commit": null,
           "health": null,
